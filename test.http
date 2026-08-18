@@ -4,3 +4,46 @@ Content-Type: application/json
 {
     "product_ids": [1,2]
 }
+
+### Single product
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "product_ids": [1]
+}
+
+### Empty product list
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "product_ids": []
+}
+
+### Nonexistent product
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "product_ids": [99999]
+}
+
+### Invalid JSON
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "product_ids": [1,2
+
+
+### Missing product_ids
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "products": [1, 2]
+}
+
+### API status
+GET http://127.0.0.1:8000/api/recommend/
