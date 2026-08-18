@@ -1,0 +1,6 @@
+POST http://127.0.0.1:8000/api/recommend/
+Content-Type: application/json
+
+{
+    "product_ids": [1,2]
+}
